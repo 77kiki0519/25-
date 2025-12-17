@@ -1,0 +1,9 @@
+
+> online-course-frontend@1.0.0 dev
+> vite --host
+
+
+  VITE v5.4.21  ready in 173 ms
+
+  ➜  Local:   http://localhost:3000/
+  ➜  Network: http://10.250.80.241:3000/
